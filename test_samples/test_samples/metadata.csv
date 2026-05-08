@@ -1,0 +1,26 @@
+sample_id,stage_int,stage_name,recording,epoch_index,start_sec,start_min,duration_sec,sample_rate_hz,n_samples,channels,file_raw,file_norm
+1,0,Wake,SC4001E0-PSG.edf,13,390,6.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_0_Wake/sample_01_stage0_Wake_ep0013_raw.npy,stage_0_Wake/sample_01_stage0_Wake_ep0013_norm.npy
+2,0,Wake,SC4001E0-PSG.edf,39,1170,19.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_0_Wake/sample_02_stage0_Wake_ep0039_raw.npy,stage_0_Wake/sample_02_stage0_Wake_ep0039_norm.npy
+3,0,Wake,SC4001E0-PSG.edf,30,900,15.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_0_Wake/sample_03_stage0_Wake_ep0030_raw.npy,stage_0_Wake/sample_03_stage0_Wake_ep0030_norm.npy
+4,0,Wake,SC4001E0-PSG.edf,45,1350,22.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_0_Wake/sample_04_stage0_Wake_ep0045_raw.npy,stage_0_Wake/sample_04_stage0_Wake_ep0045_norm.npy
+5,0,Wake,SC4001E0-PSG.edf,17,510,8.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_0_Wake/sample_05_stage0_Wake_ep0017_raw.npy,stage_0_Wake/sample_05_stage0_Wake_ep0017_norm.npy
+6,1,N1,SC4001E0-PSG.edf,1499,44970,749.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_1_N1/sample_06_stage1_N1_ep1499_raw.npy,stage_1_N1/sample_06_stage1_N1_ep1499_norm.npy
+7,1,N1,SC4001E0-PSG.edf,1543,46290,771.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_1_N1/sample_07_stage1_N1_ep1543_raw.npy,stage_1_N1/sample_07_stage1_N1_ep1543_norm.npy
+8,1,N1,SC4001E0-PSG.edf,1023,30690,511.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_1_N1/sample_08_stage1_N1_ep1023_raw.npy,stage_1_N1/sample_08_stage1_N1_ep1023_norm.npy
+9,1,N1,SC4001E0-PSG.edf,1676,50280,838.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_1_N1/sample_09_stage1_N1_ep1676_raw.npy,stage_1_N1/sample_09_stage1_N1_ep1676_norm.npy
+10,1,N1,SC4001E0-PSG.edf,1675,50250,837.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_1_N1/sample_10_stage1_N1_ep1675_raw.npy,stage_1_N1/sample_10_stage1_N1_ep1675_norm.npy
+11,2,N2,SC4001E0-PSG.edf,1026,30780,513.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_2_N2/sample_11_stage2_N2_ep1026_raw.npy,stage_2_N2/sample_11_stage2_N2_ep1026_norm.npy
+12,2,N2,SC4001E0-PSG.edf,1248,37440,624.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_2_N2/sample_12_stage2_N2_ep1248_raw.npy,stage_2_N2/sample_12_stage2_N2_ep1248_norm.npy
+13,2,N2,SC4001E0-PSG.edf,1030,30900,515.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_2_N2/sample_13_stage2_N2_ep1030_raw.npy,stage_2_N2/sample_13_stage2_N2_ep1030_norm.npy
+14,2,N2,SC4001E0-PSG.edf,1237,37110,618.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_2_N2/sample_14_stage2_N2_ep1237_raw.npy,stage_2_N2/sample_14_stage2_N2_ep1237_norm.npy
+15,2,N2,SC4001E0-PSG.edf,1094,32820,547.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_2_N2/sample_15_stage2_N2_ep1094_raw.npy,stage_2_N2/sample_15_stage2_N2_ep1094_norm.npy
+16,3,N3,SC4001E0-PSG.edf,1108,33240,554.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_3_N3/sample_16_stage3_N3_ep1108_raw.npy,stage_3_N3/sample_16_stage3_N3_ep1108_norm.npy
+17,3,N3,SC4001E0-PSG.edf,1055,31650,527.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_3_N3/sample_17_stage3_N3_ep1055_raw.npy,stage_3_N3/sample_17_stage3_N3_ep1055_norm.npy
+18,3,N3,SC4001E0-PSG.edf,1059,31770,529.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_3_N3/sample_18_stage3_N3_ep1059_raw.npy,stage_3_N3/sample_18_stage3_N3_ep1059_norm.npy
+19,3,N3,SC4001E0-PSG.edf,1098,32940,549.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_3_N3/sample_19_stage3_N3_ep1098_raw.npy,stage_3_N3/sample_19_stage3_N3_ep1098_norm.npy
+20,3,N3,SC4001E0-PSG.edf,1052,31560,526.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_3_N3/sample_20_stage3_N3_ep1052_raw.npy,stage_3_N3/sample_20_stage3_N3_ep1052_norm.npy
+21,4,REM,SC4001E0-PSG.edf,1356,40680,678.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_4_REM/sample_21_stage4_REM_ep1356_raw.npy,stage_4_REM/sample_21_stage4_REM_ep1356_norm.npy
+22,4,REM,SC4001E0-PSG.edf,1205,36150,602.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_4_REM/sample_22_stage4_REM_ep1205_raw.npy,stage_4_REM/sample_22_stage4_REM_ep1205_norm.npy
+23,4,REM,SC4001E0-PSG.edf,1350,40500,675.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_4_REM/sample_23_stage4_REM_ep1350_raw.npy,stage_4_REM/sample_23_stage4_REM_ep1350_norm.npy
+24,4,REM,SC4001E0-PSG.edf,1213,36390,606.5,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_4_REM/sample_24_stage4_REM_ep1213_raw.npy,stage_4_REM/sample_24_stage4_REM_ep1213_norm.npy
+25,4,REM,SC4001E0-PSG.edf,1212,36360,606.0,30,100,3000,"['EEG Fpz-Cz', 'EEG Pz-Oz', 'EOG horizontal']",stage_4_REM/sample_25_stage4_REM_ep1212_raw.npy,stage_4_REM/sample_25_stage4_REM_ep1212_norm.npy
